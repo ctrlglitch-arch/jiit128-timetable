@@ -15,6 +15,9 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:va
 td button{display:block;width:100%;text-align:left;margin-bottom:4px;padding:5px;min-height:0}
 dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;width:min(92vw,360px)}dialog label{display:block}dialog label>*{width:100%}
 .oth{border-left:6px solid #8b877e!important}
+@media(min-width:800px){body{padding:24px 32px;font-size:16px}main{max-width:1600px}.bar,#set{max-width:720px}
+#out{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));column-gap:20px;align-items:stretch}#out>p,#out>.wrap{grid-column:1/-1;min-width:0}
+table{table-layout:fixed;min-width:1200px;font-size:13px}th:first-child{width:52px}td{overflow-wrap:anywhere}}
 </style></head><body><main>
 <header><h1 id="h"></h1><button id="theme"></button></header><p id="sub"></p>
 <details id="set"><summary></summary><label>Batch<select id="batch"></select></label><label>My DE-1<select id="de"></select></label><label>My HSS-1<select id="hss"></select></label><div id="subs"></div></details>
